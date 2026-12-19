@@ -2,7 +2,6 @@
 
 **Visual Instance and Subregion Training-Free Auditing** · [简体中文](README.zh-CN.md)
 
-If you can check only 20 of 100 satellite scenes before training a land-cover model, **which 20 should you open, and where should you look?**
 
 VISTA checks existing segmentation labels against visual references from the same dataset. It ranks scenes for review and highlights suspect regions in each image. Reviewers can compare each highlighted region with the retrieved examples before editing a label.
 
