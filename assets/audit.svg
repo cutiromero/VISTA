@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1188 418" width="1188" height="418" role="img" aria-labelledby="title desc">
+  <title id="title">VISTA: two kinds of land-cover label errors in one illustrated scene</title>
+  <desc id="desc">A synthetic farm landscape, an existing mask and two hatched review prompts. A is a pond labeled as cropland. B is a field boundary that extends into the river. The illustration is not a measured prediction.</desc>
+  <defs>
+    <clipPath id="tile"><rect width="368" height="272" rx="9"/></clipPath>
+    <linearGradient id="water" gradientTransform="rotate(22 .5 .5)">
+      <stop stop-color="#163e44"/><stop offset=".45" stop-color="#216165"/><stop offset="1" stop-color="#428885"/>
+    </linearGradient>
+    <linearGradient id="pond-water" x2=".7" y2="1">
+      <stop stop-color="#123b44"/><stop offset=".55" stop-color="#23646b"/><stop offset="1" stop-color="#4e9392"/>
+    </linearGradient>
+    <pattern id="rows" patternUnits="userSpaceOnUse" width="6" height="36" patternTransform="rotate(-16)">
+      <path fill="#15351d" opacity=".23" d="M0 0h1.5v36H0z"/>
+      <path stroke="#fff9b4" opacity=".32" d="M2.5 0v36"/>
+    </pattern>
+    <pattern id="stubble" patternUnits="userSpaceOnUse" width="4" height="24" patternTransform="rotate(74)">
+      <path stroke="#775f2b" opacity=".45" d="M1 0v24"/>
+      <path stroke="#ffffd4" opacity=".32" d="M2.6 0v24"/>
+    </pattern>
+    <pattern id="orchard" width="7" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-16)">
+      <rect width="7" height="8" fill="#9eaa56"/>
+      <circle cx="3.5" cy="4.6" r="2.9" fill="#4b6536"/><circle cx="2.6" cy="3.5" r="2.1" fill="#657e41"/>
+    </pattern>
+    <pattern id="trees" width="45" height="41" patternUnits="userSpaceOnUse" patternTransform="rotate(13)">
+      <rect width="45" height="41" fill="#274c37"/>
+      <g fill="#193e30"><circle cx="10" cy="15" r="10"/><circle cx="32" cy="11" r="8"/><circle cx="26" cy="32" r="11"/></g>
+      <g fill="#315b38"><circle cx="8" cy="11" r="8"/><circle cx="21" cy="8" r="6"/><circle cx="30" cy="19" r="8"/><circle cx="42" cy="32" r="9"/><circle cx="19" cy="33" r="7"/></g>
+      <g fill="#436b3e"><circle cx="5" cy="8" r="4"/><circle cx="32" cy="6" r="6"/><circle cx="13" cy="25" r="6"/><circle cx="35" cy="27" r="4"/><circle cx="6" cy="38" r="5"/></g>
+      <g fill="#608047"><circle cx="12" cy="21" r="3"/><circle cx="29" cy="4" r="3"/><circle cx="24" cy="35" r="4"/><circle cx="41" cy="12" r="5"/></g>
+    </pattern>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <rect width="10" height="10" fill="#f64629" fill-opacity=".92"/><path stroke="#ffb479" stroke-width="3" d="M1 0v10"/>
+    </pattern>
+    <!-- The same geometry is reused in all three views. -->
+    <path id="river" d="M180 -12C195 40 259 32 251 86C246 118 220 130 199 154C180 176 177 199 190 221C208 250 242 268 242 298H312C303 251 229 226 246 188C257 162 315 136 310 80C305 27 260 12 247 -12Z"/>
+    <path id="pond" d="M46 49Q53 40 76 38L102 33Q115 31 119 46L128 73Q131 85 119 94L90 106Q73 111 63 99L42 75Q34 62 46 49Z"/>
+    <path id="annex" d="M251 86L290 97L278 136L199 154C220 130 246 118 251 86Z"/>
+    <path id="wood" d="M-5 -5H102L108 12L134 8L149 60L145 76L157 112L84 132L78 125L-5 149ZM275 181L318 163L332 137L342 143L372 129V235L331 243L323 221L290 223ZM-5 252L57 240L70 277H-5Z"/>
+    <path id="road" d="M-5 238L183 210Q212 204 244 200L373 182" fill="none"/>
+    <g id="landscape">
+      <rect width="368" height="272" fill="#917e46"/>
+      <g stroke="#615d35" stroke-width="1.3" stroke-linejoin="round">
+        <path fill="#c7bb73" d="M-3 -3H214L258 87L-5 160Z"/>
+        <path fill="#9aa53f" d="M93 -4H151L169 58L145 65Z"/>
+        <path fill="#64803d" d="M166 45L211 34L252 69L177 89Z"/>
+        <path fill="#a1ad56" d="M-4 148L92 122L116 224L-2 241Z"/>
+        <path fill="#cdb266" d="M68 130L156 105L181 213L93 230Z"/>
+        <path fill="#87934d" d="M-3 189L117 155L129 222L-4 248Z"/>
+        <path fill="#e1c883" d="M40 177L69 168L86 228L57 234Z"/>
+        <path fill="#bf9a54" d="M85 183L118 174L129 221L97 229Z"/>
+        <path fill="#8ba54c" d="M141 117L252 86L249 143L155 166Z"/>
+        <path fill="#bec97b" d="M155 166L204 153L200 211L165 217Z"/>
+        <path fill="url(#orchard)" d="M-4 241L109 220L122 276H-4Z"/>
+        <path fill="#cdbb68" d="M110 218L199 202L266 276H124Z"/>
+        <path fill="#5b723d" d="M123 217L164 211L177 276H140Z"/>
+        <path fill="#a6af67" d="M236 -4H374V285H251L219 195L257 117Z"/>
+        <path fill="#c5ae62" d="M245 0H336L352 51L290 66Z"/>
+        <path fill="url(#orchard)" d="M267 74L373 45V87L295 111Z"/>
+        <path fill="#dec272" d="M294 110L371 87V137L262 167Z"/>
+        <path fill="#5e843f" d="M264 167L367 136L372 183L245 203Z"/>
+        <path fill="#d7bf68" d="M242 200L338 187L353 272L282 280Z"/>
+        <path fill="#778c39" d="M264 246L336 227L350 277H289Z"/>
+      </g>
+      <path fill="url(#rows)" d="M0 0H369V275H0Z"/>
+      <path fill="url(#stubble)" d="M148 -2H216L207 35L166 46ZM69 130L140 112L151 156L82 175ZM142 117L251 86L243 143L155 165ZM300 110L370 88V135L277 166ZM112 222L197 206L255 274H125Z"/>
+      <g stroke="#e8d4a1" stroke-width="2.6" fill="none"><path d="M-5 190L141 149M126 0L189 210M-5 156L247 85M163 214L178 277M320 0L338 53"/></g>
+      <use xlink:href="#wood" stroke="#395635" stroke-width="4" fill="url(#trees)"/>
+      <use xlink:href="#river" stroke="#69834b" stroke-width="10" fill="none"/>
+      <use xlink:href="#river" stroke="#bac077" stroke-width="3.5" fill="url(#water)"/>
+      <path d="M226 -8C234 19 305 52 285 102S186 178 225 224S288 264 289 279" fill="none" stroke="#69b2a6" stroke-width="13" opacity=".17"/>
+      <path d="M195 -4C213 28 278 35 257 96S159 169 211 236M255 189Q260 178 272 168M282 28Q301 48 302 70" stroke="#78b8b1" stroke-width="2" fill="none" opacity=".55"/>
+      <use xlink:href="#pond" fill="none" stroke="#61783d" stroke-width="9"/>
+      <use xlink:href="#pond" fill="url(#pond-water)" stroke="#94aa64" stroke-width="2.5"/>
+      <path d="M47 59Q59 43 87 43M96 40L104 39M119 67Q135 88 89 100" fill="none" stroke="#91cabe" opacity=".45" stroke-width="2"/>
+      <use xlink:href="#road" stroke="#353d32" stroke-width="14" opacity=".45" transform="translate(1 2)"/>
+      <use xlink:href="#road" stroke="#bfb896" stroke-width="11"/>
+      <use xlink:href="#road" stroke="#e7ddbf" stroke-width="7"/>
+      <use xlink:href="#road" stroke="#a69f7a" stroke-width="1"/>
+    </g>
+    <g id="mask">
+      <rect width="368" height="272" fill="#f2cb67"/>
+      <use xlink:href="#wood" fill="#398260"/>
+      <use xlink:href="#pond" fill="#f2cb67"/>
+      <use xlink:href="#river" fill="#398ccc"/>
+      <use xlink:href="#annex" fill="#f2cb67" stroke="#f2cb67" stroke-width=".8"/>
+      <use xlink:href="#road" stroke="#fffcf1" stroke-width="10"/>
+    </g>
+    <g id="prompts">
+      <use xlink:href="#landscape"/>
+      <rect width="368" height="272" fill="#122a38" opacity=".29"/>
+      <g stroke="#ffffff" stroke-width="3.5" fill="url(#hatch)" stroke-linejoin="round">
+        <use xlink:href="#pond"/><use xlink:href="#annex"/>
+      </g>
+      <g fill="#112e38" stroke="#fff" stroke-width="2.5">
+        <circle cx="83" cy="70" r="18"/><circle cx="260" cy="117" r="18"/>
+      </g>
+      <g fill="white" font-size="23" font-weight="700" text-anchor="middle"><text x="83" y="78">A</text><text x="260" y="125">B</text></g>
+    </g>
+  </defs>
+  <rect width="1188" height="418" rx="16" fill="#f2f5f3"/>
+  <g font-family="'Segoe UI',Arial,sans-serif" fill="#102e35">
+    <g font-size="27" font-weight="650"><text x="24" y="42">Illustrative scene</text><text x="410" y="42">Existing labels</text><text x="796" y="42">Review prompts</text></g>
+    <g transform="translate(24 62)" clip-path="url(#tile)"><use xlink:href="#landscape"/></g>
+    <g transform="translate(410 62)" clip-path="url(#tile)"><use xlink:href="#mask"/></g>
+    <g transform="translate(796 62)" clip-path="url(#tile)"><use xlink:href="#prompts"/></g>
+    <g transform="translate(24 366)" font-size="22" font-weight="500">
+      <rect width="22" height="22" rx="4" fill="#f2cb67"/><text x="32" y="19">Cropland</text>
+      <rect x="162" width="22" height="22" rx="4" fill="#398260"/><text x="194" y="19">Woodland</text>
+      <rect x="342" width="22" height="22" rx="4" fill="#398ccc"/><text x="374" y="19">Water bodies</text>
+      <rect x="557" width="22" height="22" rx="4" fill="#fffcf1" stroke="#83928d"/><text x="589" y="19">Roads</text>
+      <path d="M700 -5V28" stroke="#bbc9c4" stroke-width="2"/>
+      <g fill="#112e38"><circle cx="758" cy="11" r="16"/><circle cx="990" cy="11" r="16"/></g>
+      <g fill="white" font-size="20" text-anchor="middle" font-weight="700"><text x="758" y="18">A</text><text x="990" y="18">B</text></g>
+      <text x="784" y="19">Whole instance</text><text x="1016" y="19">Subregion</text>
+    </g>
+  </g>
+</svg>
